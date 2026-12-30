@@ -1,0 +1,12 @@
+crop,kc_initial,kc_mid,kc_late,notes
+Wheat,0.70,1.15,0.25,Indicative teaching values; local variety and climate may change values
+Rice,1.05,1.20,0.90,Indicative teaching values; paddy water management needs a separate field balance
+Maize,0.30,1.20,0.60,Indicative teaching values; local variety and climate may change values
+Tomato,0.60,1.15,0.80,Indicative teaching values; local variety and climate may change values
+Potato,0.50,1.15,0.75,Indicative teaching values; local variety and climate may change values
+Cotton,0.35,1.15,0.70,Indicative teaching values; local variety and climate may change values
+Sugarcane,0.40,1.25,0.75,Indicative teaching values; local variety and climate may change values
+Soybean,0.40,1.15,0.50,Indicative teaching values; local variety and climate may change values
+Groundnut,0.40,1.15,0.60,Indicative teaching values; local variety and climate may change values
+Pulses,0.40,1.10,0.35,Generic indicative values; identify the pulse species for field use
+Other / custom,0.70,1.05,0.70,Generic starting values; replace with locally validated crop coefficients
